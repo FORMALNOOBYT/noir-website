@@ -439,8 +439,8 @@
     <section class="section" id="whats-new">
       <div class="wrap">
         <div class="release-card reveal">
-          <div><div class="eyebrow">What's new</div><h2>Something good<br>is taking shape.</h2><p>NOIR is getting its public home ready. Release information and installer details will appear here when they're officially available.</p></div>
-          <div class="release-state">Public release details coming soon</div>
+          <div><div class="eyebrow">What's new</div><h2>NOIR is here.<br>Make it yours.</h2><p>The Windows installer is available. Download NOIR and start building your own personal music space.</p></div>
+          <div class="release-state">Windows installer available</div>
         </div>
       </div>
     </section>
@@ -448,8 +448,8 @@
     <section class="section" id="download">
       <div class="wrap">
         <div class="release-card reveal">
-          <div><div class="eyebrow">Your next listening space</div><h2>Make room for<br><span class="gradient-text">better listening.</span></h2><p>NOIR downloads are being prepared. Check back here for the official Windows installer and release information.</p></div>
-          <div><button class="btn btn-primary" id="downloadButton" type="button" disabled>Downloads are being prepared <span aria-hidden="true">↗</span></button><p style="font-size:.68rem;color:#777184;margin:12px 0 0;max-width:230px;line-height:1.6">The download button will activate when an official public release is available.</p></div>
+          <div><div class="eyebrow">Your next listening space</div><h2>Make room for<br><span class="gradient-text">better listening.</span></h2><p>Download the NOIR Windows installer and give your local music collection a home of its own.</p></div>
+          <div><a class="btn btn-primary" id="downloadButton" href="./NOIR-Setup.exe" download="NOIR-Setup.exe">Download NOIR <span aria-hidden="true">↓</span></a><p style="font-size:.68rem;color:#aaa3b7;margin:12px 0 0;max-width:230px;line-height:1.6">Windows installer · 2.48 MB</p></div>
         </div>
       </div>
     </section>
@@ -459,8 +459,8 @@
         <div class="section-head reveal"><div class="eyebrow">A few answers</div><h2>Good to<br><span class="gradient-text">know.</span></h2><p>A little more about what NOIR is and how the website will work.</p></div>
         <div class="faq-list reveal">
           <details><summary>What is NOIR?</summary><p>NOIR is a desktop music player centered around your personal local music collection.</p></details>
-          <details><summary>Is NOIR available to download?</summary><p>The public download is not available yet. This page will link to the official installer when a release is published.</p></details>
-          <details><summary>Where will downloads come from?</summary><p>Official installers will be linked from the NOIR download page and its public release repository. Always use the official NOIR links.</p></details>
+          <details><summary>Is NOIR available to download?</summary><p>Yes. Use the Download NOIR button on this page to download the Windows installer.</p></details>
+          <details><summary>Where does the installer come from?</summary><p>The installer is hosted in the official public NOIR website repository. Use this website as your download source.</p></details>
           <details><summary>Which audio formats are supported?</summary><p>The current NOIR project is designed to support MP3, WAV, M4A, AAC, OGG, FLAC and OPUS files. Exact support may depend on the app release.</p></details>
         </div>
       </div>
@@ -478,10 +478,6 @@
   </footer>
 
   <script>
-    // Add the official public release URL here when the NOIR downloads repository is ready.
-    // Example: const NOIR_DOWNLOAD_URL = "https://github.com/FORMALNOOBYT/noir-downloads/releases/latest";
-    const NOIR_DOWNLOAD_URL = "";
-
     const topbar = document.getElementById('topbar');
     const menuToggle = document.getElementById('menuToggle');
     const navLinks = document.getElementById('navLinks');
@@ -549,19 +545,6 @@
 
     document.getElementById('year').textContent = new Date().getFullYear();
 
-    // The download button intentionally stays inactive until an official public installer exists.
-    // When the release URL is ready, the disabled button becomes a real download link.
-    if (NOIR_DOWNLOAD_URL.trim()) {
-      const currentButton = document.getElementById('downloadButton');
-      const downloadLink = document.createElement('a');
-      downloadLink.className = 'btn btn-primary';
-      downloadLink.id = 'downloadButton';
-      downloadLink.href = NOIR_DOWNLOAD_URL;
-      downloadLink.target = '_blank';
-      downloadLink.rel = 'noopener noreferrer';
-      downloadLink.innerHTML = 'Download NOIR <span aria-hidden="true">↗</span>';
-      currentButton.replaceWith(downloadLink);
-    }
   </script>
 </body>
 </html>
